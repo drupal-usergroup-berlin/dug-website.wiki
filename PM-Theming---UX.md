@@ -1,7 +1,3 @@
-Datum: 20.03.2016  
-Teilnehmer: Fabian, Florian  
-----
-
 Frontend-Theming-Topics
 =======================
 
