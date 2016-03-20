@@ -26,7 +26,7 @@ Screen/UX-Design
 Templating
 ----------
 
-### Identifizeirung überschüssige Ausgaben
+### Identifizierung überschüssige Ausgaben
 
 ### Identifizierung Markupsystem Seitenbereiche
 
