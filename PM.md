@@ -10,6 +10,7 @@
 	- CTA homepage
 	- Footer-Content
 	- TODO-Hinweis  Übersetzbarkeit nicht vergessen
+	- Handling pro Block als Einzelfile
 - Eingehen auf Designdinge oder erstmal weitermachen vor noch mehr Fässern
 - Struktur kann in DOT-File (o.ä.) übertragen werden; sowohl zu Dokumentation als auch zum weiteren Tracking (Done, Alias, Systemname, fehlt, verschoben, needs review, etc.)
 - Flags-Handling fehlt
