@@ -1,1 +1,0 @@
-Dieser Bereich sammelt Entwürfe und Varianten für Texte die auf drupaberlin.de erscheinen.
