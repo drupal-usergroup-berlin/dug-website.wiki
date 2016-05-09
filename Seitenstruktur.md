@@ -1,0 +1,1 @@
+Ein grober Überblick der Seitenstruktur existiert als [gliffy-Entwurf](http://www.gliffy.com/go/publish/10275409).
